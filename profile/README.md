@@ -4,6 +4,8 @@ The most important finding in this Distribution.ai review is also the simplest: 
 
 I earn a commission if you start using Distribution.ai through a link in this article, at no extra cost to you. That is why I would rather point you toward the trial when the fit is uncertain than encourage an unnecessary Business subscription.
 
+<img width="3160" height="1707" alt="image" src="https://github.com/user-attachments/assets/e0299a5f-3a8f-41e2-862d-f53f8ea2cef4" />
+
 **Want to check the current offer first?** [👉 Start your 15-day Distribution.ai free trial](https://www.distribution.ai/?via=li)
 
 ## Distribution.ai pricing: every published option explained
